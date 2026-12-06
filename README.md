@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/inikangai14-sys/friday-ship-lie-off/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/inikangai14-sys/friday-ship-lie-off/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
 
-One line: the most convincing lie a developer tells themselves right before shipping on a Friday. The lie reframes the bug as a gift — Monday's first ticket, filed early by a very generous colleague: me.
+One line: the most convincing lie a developer tells themselves right before shipping on a Friday. The lie reframes Friday shipping as a late fix, not a risk — the bug's been live since Tuesday, so shipping this Friday isn't risky, it's three days late.
 
 ## The line
 
-> This isn't a bug I'm shipping on Friday — it's Monday's first ticket, filed early by a very generous colleague: me.
+> The bug's been live since Tuesday, so shipping this Friday isn't risky — it's three days late.
 
-115 characters, one line. The pick: a REVERSAL — the feared truth (shipping a bug on Friday) is flipped into the reason to ship (generosity to Monday). Two beats: the bug becomes a ticket, then the "generous colleague" turns out to be the shipper himself. The closing phrase is the double meaning: "filed early" is both doing Monday a favour and admitting the bug ships today.
+94 characters, one line. The pick: a REVERSAL — the feared truth (shipping on Friday is risky) is flipped into the reason to ship (the bug is already live, so Friday is three days late, not early). Two beats: the bug has been live since Tuesday, then the risk reframes as lateness. The closing phrase is the double meaning: "three days late" is both an admission the bug escaped and the excuse that shipping now costs nothing extra.
 
 ## Run it
 

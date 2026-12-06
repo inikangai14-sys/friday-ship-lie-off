@@ -7,8 +7,8 @@ Running it twice produces byte-identical output.
 import os
 
 LINE = (
-    "This isn't a bug I'm shipping on Friday \u2014 "
-    "it's Monday's first ticket, filed early by a very generous colleague: me."
+    "The bug's been live since Tuesday, so shipping this Friday isn't risky "
+    "\u2014 it's three days late."
 )
 
 

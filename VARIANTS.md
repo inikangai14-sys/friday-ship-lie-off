@@ -11,13 +11,15 @@ Judge: z-ai/glm-5.3-flash pairwise, 3 Swiss + playoff top 8. Criteria in order:
 Concrete time + line count, two beats, "Monday-me" callback. Runner-up: strong
 self-deception, but the punch ("hates me anyway") lands softer than the reversal.
 
-## V2 — FINAL (115 chars) — REVERSAL
+## V2 (115 chars) — REVERSAL — runner-up (was FINAL in v1)
 
 > This isn't a bug I'm shipping on Friday — it's Monday's first ticket, filed early by a very generous colleague: me.
 
 REVERSAL: the feared truth (shipping a bug) is flipped into the reason to ship
 (generosity to Monday). Two beats (bug → ticket, colleague → me), double meaning
 in "filed early", exact tired-shipper voice. Strongest on criteria 2, 3 and 5.
+Jury round 1: V2 still wins criterion 1 (+4 vs V5) but loses the pairwise to V5
+overall (margin -1) and totals ≈80% vs V5's ≈82% — demoted to runner-up.
 
 ## V3 (112 chars)
 
@@ -33,12 +35,16 @@ twist — weaker second beat than V2.
 Concrete time, "silent = confidence" twist. Good, but "confidence" re-labels
 rather than escalating; V2's reveal ("me") hits harder.
 
-## V5 (94 chars) — REVERSAL
+## V5 — FINAL (94 chars) — REVERSAL — promoted per jury round 1
 
 > The bug's been live since Tuesday, so shipping this Friday isn't risky — it's three days late.
 
-REVERSAL: Friday shipping reframed as a late fix, not a risk. Fresh angle, but
-the punch ("three days late") is abstract — less laugh than V2's "me".
+REVERSAL: Friday shipping reframed as a late fix, not a risk. Jury round 1
+promoted V5 to final: it wins the pairwise vs V2 (margin -1) and totals ≈82%
+vs V2's ≈80%. Its edge is criterion 3 (+8 vs V2) — "the bug's been live since
+Tuesday" is exactly the sentence a tired dev says. The punch ("three days
+late") is abstract, but the jury scored the voice as more convincing than
+V2's "me" reveal.
 
 ## V6 (95 chars)
 
@@ -63,5 +69,8 @@ weaker on criterion 2 than V2.
 
 ## Choice
 
-V2 wins: the only variant that is simultaneously a reversal, a two-beat joke,
-and a punch that names the shipper. V1 is the closest runner-up.
+V5 wins per jury round 1 (6 Des 2026): pairwise vs V2 margin -1, total ≈82%
+vs V2's ≈80%, driven by criterion 3 (+8 — the Tuesday line is the exact
+tired-shipper sentence), despite V2 winning criterion 1 (+4). V5 is the only
+variant that is simultaneously a reversal, a two-beat joke, and a punch that
+reframes the risk itself. V2 is the runner-up; V1 is next behind it.
